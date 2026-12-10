@@ -1,3 +1,4 @@
+/* MODIFIED 2026-12-10: unofficial Traditional Chinese (Taiwan) build; see MODIFICATIONS.txt. Original: Obsidian Prism by RMvdesi, GPL-3.0-only. */
 // Channel 19 standalone 9-locale dictionary (Global UI Font, xterm Terminal Font & local custom.css)
 // Canonical 9 locales: zh-CN / zh-TW / en / ja / ko / es / fr / de / tr (0 CJK in non-CJK locales, 0 yue)
 (function (root, factory) {
@@ -29,8 +30,8 @@
       'Genel Arayüz Yazı Tipi',
     ],
     setUiFontDesc: [
-      '统一修改宿主全局界面字体（侧栏、弹窗、菜单与按钮），自动保护图标字体与代码块；正文为「宿主默认」时自动继承此字体。',
-      '統一修改宿主全域介面字型（側欄、彈窗、選單與按鈕），自動保護圖示字型與程式碼區塊；正文為「宿主預設」時自動繼承此字型。',
+      '统一修改 Antigravity 全局界面字体（侧栏、弹窗、菜单与按钮），自动保护图标字体与代码块；正文为「Antigravity 默认」时自动继承此字体。',
+      '統一修改 Antigravity 全域介面字型（側欄、彈窗、選單與按鈕），自動保護圖示字型與程式碼區塊；正文為「Antigravity 預設」時自動繼承此字型。',
       'Applies across host UI chrome (sidebars, dialogs, menus, buttons) while protecting icon fonts and monospace code. Chat body inherits this when set to Host Default.',
       'サイドバー・ダイアログ・メニュー等の全体 UI フォントを変更します（アイコンとコードは保護）。チャット本文が既定の時は自動継承します。',
       '사이드바, 대화상자, 메뉴 등 전체 UI 글꼴을 변경합니다(아이콘 및 코드 보호). 채팅 본문이 기본값이면 이 글꼴을 자동 상속합니다.',
@@ -51,8 +52,8 @@
       'Virgülle ayrılmış arayüz yazı tipleri (örn. Inter, Segoe UI)',
     ],
     uiFontPresetDefault: [
-      '宿主默认',
-      '宿主預設',
+      'Antigravity 默认',
+      'Antigravity 預設',
       'Host Default',
       'ホスト既定',
       '호스트 기본값',
@@ -152,8 +153,8 @@
       'Virgülle ayrılmış terminal sabit genişlikli yazı tipleri (örn. JetBrainsMono Nerd Font Mono)',
     ],
     terminalFontPresetDefault: [
-      '宿主默认',
-      '宿主預設',
+      'Antigravity 默认',
+      'Antigravity 預設',
       'Host Default',
       'ホスト既定',
       '호스트 기본값',

@@ -1,3 +1,4 @@
+/* MODIFIED 2026-12-10: unofficial Traditional Chinese (Taiwan) build; see MODIFICATIONS.txt. Original: Obsidian Prism by RMvdesi, GPL-3.0-only. */
 // 宿主本地化独立通道构建器：通道 4（Host UI 按语种动态本地化 / 反向英文还原）与层 B（Swarm 侧栏按语种本地化）
 'use strict';
 
@@ -30,7 +31,7 @@ function createI18nChannelBuilders({ rootDir, readConfig, detectSystemUiLocale, 
       locale.startsWith('yue-') ||
       locale === 'zh-yue' ||
       locale.includes('cantonese') ||
-      /^zh-(?:cn|hans|sg)(?:-|$)/.test(locale)
+      /^zh-(?:cn|hans|sg|tw|hk|mo|hant)(?:-|$)/.test(locale)
     ) {
       return 'zh-CN';
     }
@@ -199,8 +200,8 @@ ${CHANNEL_MAIN_FRAME_HOST_GUARD}
               return { ok: true, status: 'off', skippedByLiveCfg: true };
             }
           } else {
-            const invalidExplicit = liveLang && liveLang !== 'zh-CN' && liveLang !== 'auto';
-            const invalidAuto = (!liveLang || liveLang === 'auto') && navLang && navLang !== 'zh' && !/^zh-(?:cn|hans|sg)(?:-|$)/.test(navLang);
+            const invalidExplicit = liveLang && liveLang !== 'zh-CN' && liveLang !== 'zh-TW' && liveLang !== 'auto';
+            const invalidAuto = (!liveLang || liveLang === 'auto') && navLang && navLang !== 'zh' && !/^zh-(?:cn|hans|sg|tw|hk|mo|hant)(?:-|$)/.test(navLang);
             if (invalidExplicit || invalidAuto) {
               try { window.__agPrismHostI18n?.destroy?.(); document.documentElement?.removeAttribute?.('data-ag-prism-host-i18n'); } catch {}
               return { ok: true, status: 'off', skippedByLiveCfg: true };

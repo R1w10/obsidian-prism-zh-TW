@@ -1,3 +1,4 @@
+/* MODIFIED 2026-12-10: unofficial Traditional Chinese (Taiwan) build; see MODIFICATIONS.txt. Original: Obsidian Prism by RMvdesi, GPL-3.0-only. */
 (function (root, factory) {
 if (typeof module === 'object' && module.exports) module.exports = factory;
 else root.__agCsUiMain = factory;
@@ -762,7 +763,7 @@ lastCrystalPrismCore = cp || null;
 lastAbsorbedSyncKey = key;
 for (const x of [tel, eff, th]) safe(() => x?.sync?.(cfg));
 if (crystalArrived) syncMP(latestPrimaryModelInfo);
-safe(() => { if (hiMode !== 'off' && curLang !== 'zh-CN' && curLang !== 'tr') { dstr(hiInst); ra(de(), 'data-ag-prism-host-i18n'); } else if (isFn(hiInst?.setMode)) hiInst.setMode(hiMode === 'on' ? 'on' : hiMode === 'off' ? 'off' : 'auto'); });
+safe(() => { if (hiMode !== 'off' && curLang !== 'zh-CN' && curLang !== 'zh-TW' && curLang !== 'tr') { dstr(hiInst); ra(de(), 'data-ag-prism-host-i18n'); } else if (isFn(hiInst?.setMode)) hiInst.setMode(hiMode === 'on' ? 'on' : hiMode === 'off' ? 'off' : 'auto'); });
 safe(() => (onOffMode('omniModule') === 'off' ? dstr(omni) : omni?.sync?.(cfg, meta)));
 safe(() => sb?.sync?.(cfg, sbMeta)); safe(() => ctxMenu?.sync?.({ enabled: ctxEnabled, lang: curLang, motionLevel: motionLv }));
 safe(() => byId(SETTINGS_SEC_ID)?.__prismMountThoughtUi?.());

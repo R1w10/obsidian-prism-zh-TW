@@ -1,3 +1,4 @@
+/* MODIFIED 2026-12-10: unofficial Traditional Chinese (Taiwan) build; see MODIFICATIONS.txt. Original: Obsidian Prism by RMvdesi, GPL-3.0-only. */
 /**
  * Obsidian Prism — Channel 4 On-Demand Host UI Localization Runtime (UMD, WeakMap reversible, 0fps idle)
  *
@@ -248,7 +249,7 @@ return true;
 }
 return false;
 }
-var STEP_SAFE_SUFFIX_RE = /^(?:Task Log|任务日志|Görev günlüğü|finished|Finished)$|(?:^|\s)finished$|(?:^|\s|·\s*)Exited\s+with\s+code\s+-?\d+$|:\s*Notification\s+timeout\s+reached$|^Notification\s+timeout\s+reached$/;
+var STEP_SAFE_SUFFIX_RE = /^(?:Task Log|任务日志|任務日誌|Görev günlüğü|finished|Finished)$|(?:^|\s)finished$|(?:^|\s|·\s*)Exited\s+with\s+code\s+-?\d+$|:\s*Notification\s+timeout\s+reached$|^Notification\s+timeout\s+reached$/;
 var STEP_PLAIN_TEXT_PREFIX_RE = /^(?:(?:Thought|Worked)\s+for\b|Thinking(?:\.\.\.|…)?$|Thought\s+process$|Asking(?:\s|$)|Waiting(?:\s|$)|Explored(?:\s|,|$)|Ran(?:\s|$)|Running(?:\s|$)|Edited(?:\s|$)|Read(?:\s|$)|Analyzed(?:\s|$)|Searched(?:\s|$)|Viewed(?:\s|$)|Listed(?:\s|$)|Checked(?:\s|$)|Deleted(?:\s|$)|Posted(?:\s|$)|Killed(?:\s|$)|Spawned(?:\s|$)|Spawning(?:\s|$)|Worked$|Timed\s+\d+|Timer\s+has\s+expired$|\d+(?:\s*\/\s*\d+)?\s+steps?$|\d+\s+tasks?\s+running$|(?:Outside|Inside)\s+of\s+Project$|Task\s+Logs?$|Agent\s+finished|Process\s+exited|Exited\s+with\s+code\s+-?\d+$|Notification\s+timeout\s+reached$|finished$|Finished$)/;
 var STEP_TAIL_EXITED_RE = /^\s*Exited\s+with\s+code\s+-?\d+$/;
 var STEP_TAIL_TIMEOUT_RE = /^\s*Notification\s+timeout\s+reached$/;
@@ -291,7 +292,7 @@ var role = getAttr(el, 'role');
 if (tag !== 'BUTTON' && tag !== 'SPAN' && role !== 'button') return false;
 if (getChildElementCount(el) > 2) return false;
 var txt = String(el.textContent || '').trim();
-return txt === 'Task Log' || txt === '任务日志' || txt === 'Görev günlüğü';
+return txt === 'Task Log' || txt === '任务日志' || txt === '任務日誌' || txt === 'Görev günlüğü';
 }
 function _iucs(el, preTokens, preTid) {
 if (!el || el.nodeType !== 1) return false;
@@ -2222,7 +2223,7 @@ var alertSpan = el.querySelector('span');
 if (alertSpan && !processedAlerts.has(alertSpan)) {
 for (var alertChild = alertSpan.firstChild; alertChild; alertChild = alertChild.nextSibling) {
 if (alertChild.nodeType === 3 && alertChild.nodeValue && alertChild.nodeValue.trim() === 'Type') {
-var typeRep = state.locale === 'tr' ? 'Yazın' : state.locale === 'zh-CN' ? '输入' : '';
+var typeRep = state.locale === 'tr' ? 'Yazın' : state.locale === 'zh-CN' ? '輸入' : '';
 if (typeRep) _wrTx(alertChild, alertChild.nodeValue, alertChild.nodeValue.replace('Type', typeRep));
 }
 }
@@ -2232,7 +2233,7 @@ processedAlerts.add(alertSpan);
 _trAt(el, ctx);
 var fwdSw = state.locale !== 'tr' && state.locale === 'zh-CN' && !isScopedChrome ? matchSandwich(el.firstChild, function (t) { return t === 'Also includes'; }, function (t) { return t === 'when working in this project.'; }) : null;
 if (fwdSw) {
-_wrTx(fwdSw.lead, fwdSw.lead.nodeValue, '在此项目中工作时，也包含');
+_wrTx(fwdSw.lead, fwdSw.lead.nodeValue, '在此專案中工作時，也包含');
 for (var bw = fwdSw.lead.nextSibling; bw && bw !== fwdSw.tail; bw = bw.nextSibling) {
 if (bw.nodeType === 3 && !(bw.nodeValue || '').trim()) _wrTx(bw, bw.nodeValue, '');
 }

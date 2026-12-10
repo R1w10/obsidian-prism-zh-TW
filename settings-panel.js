@@ -1,3 +1,4 @@
+/* MODIFIED 2026-12-10: unofficial Traditional Chinese (Taiwan) build; see MODIFICATIONS.txt. Original: Obsidian Prism by RMvdesi, GPL-3.0-only. */
 // Settings Control Center
 (function (root) {
   'use strict';
@@ -2140,7 +2141,7 @@
       const hiDescEl = hiRow ? qs(hiRow, '[data-k="d"]') : null;
       if (hiDescEl) {
         const hiModeNow = effVal('hostLocalization', l);
-        const hiDisabledNow = hiModeNow === 'off' || (hiModeNow === 'auto' && l !== 'zh-CN');
+        const hiDisabledNow = hiModeNow === 'off' || (hiModeNow === 'auto' && l !== 'zh-CN' && l !== 'zh-TW');
         let extZhActive = false;
         if (hiDisabledNow) {
           try {

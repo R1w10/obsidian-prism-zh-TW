@@ -1,3 +1,4 @@
+/* MODIFIED 2026-12-10: unofficial Traditional Chinese (Taiwan) build; see MODIFICATIONS.txt. Original: Obsidian Prism by RMvdesi, GPL-3.0-only. */
 (function (root, factory) {
   if (typeof module === 'object' && module.exports) module.exports = factory();
   else root.__agCsLocales = factory();
@@ -162,7 +163,7 @@
     ],
     setUpdateChannelDesc: [
       '选择仅接收稳定正式版，或提前体验含 -beta / -rc 的尝鲜版。',
-      '選擇僅接收穩定正式版，或搶先體驗含 -beta / -rc 的嚐鮮版。',
+      '選擇僅接收穩定正式版，或搶先體驗含 -beta / -rc 的測試版。',
       'Receive stable releases only, or opt into -beta / -rc pre-releases.',
       '安定版のみか、-beta / -rc 先行版を受け取るか選択します。',
       '안정 정식 버전만 받거나 -beta / -rc 사전 체험판을 선택합니다.',
@@ -224,7 +225,7 @@
     ],
     updHotDone: [
       '热更新已生效（若含核心或底层变更，请按 Ctrl+R / Cmd+R 强刷或重启）',
-      '熱更新已生效（若含核心或底層變更，請按 Ctrl+R / Cmd+R 強刷或重啟）',
+      '熱更新已生效（若含核心或底層變更，請按 Ctrl+R / Cmd+R 強制重新整理或重啟）',
       'Hot-reloaded (hard reload Ctrl+R / Cmd+R or restart if core changed)',
       'ホット更新完了（コア変更時は Ctrl+R / Cmd+R で再読込・再起動）',
       '핫 리로드 완료 (코어 변경 시 Ctrl+R / Cmd+R 새로고침 또는 재시작)',
@@ -244,7 +245,7 @@
     ],
     updHotNote: [
       '支持热加载即时生效，部分核心/样式或后台服务变更需强刷页面（Ctrl+R / Cmd+R）或重启 Antigravity。',
-      '支援熱載入即時生效，部分核心/樣式或背景服務變更需強刷頁面（Ctrl+R / Cmd+R）或重啟 Antigravity。',
+      '支援熱載入即時生效，部分核心/樣式或背景服務變更需強制重新整理頁面（Ctrl+R / Cmd+R）或重啟 Antigravity。',
       'Hot reload applies immediately; core, style, or background service changes need a hard reload (Ctrl+R / Cmd+R) or Antigravity restart.',
       'ホットリロードで即時反映；コア・スタイル・バックグラウンドサービス変更時は強更新 (Ctrl+R / Cmd+R) または Antigravity 再起動が必要です。',
       '핫 리로드로 즉시 적용되며, 일부 코어/스타일 또는 백그라운드 서비스 변경은 강제 새로고침(Ctrl+R / Cmd+R)이나 Antigravity 재시작이 필요합니다.',
@@ -254,7 +255,7 @@
     ],
     storageHealthTitle: [
       '对话库体积体检',
-      '對話庫體積體檢',
+      '對話資料大小檢查',
       'Conversation DB Health',
       '会話DB容量チェック',
       '대화 DB 용량 점검',
@@ -264,7 +265,7 @@
     ],
     storageHealthIdle: [
       '展开自动体检（防后台内存膨胀）',
-      '展開自動體檢（防背景記憶體膨脹）',
+      '展開自動健康檢查（防背景記憶體膨脹）',
       'Auto-checks DB bloat for background service',
       '展開時に自動点検（メモリ肥大防止）',
       '펼칠 때 자동 점검 (메모리 비대화 방지)',
@@ -407,7 +408,7 @@
     ],
     storageArchiveRestartConfirmDesc: [
       '确认后将：① 固化首页 Token 账本；② 温和关闭 Antigravity 并等待后台完全退出；③ 仅移动已结束满 2 小时的子代理（主对话 100% 保留、零删除、随时还原）；④ 自动重启。',
-      '確認後將：① 固化首頁 Token 帳本；② 溫和關閉 Antigravity 並等待背景完全退出；③ 僅移動已結束滿 2 小時的子代理（主對話 100% 保留、零刪除、隨時還原）；④ 自動重啟。',
+      '確認後將：① 保存首頁的 Token 用量紀錄；② 溫和關閉 Antigravity 並等待背景完全退出；③ 僅移動已結束滿 2 小時的子代理（主對話 100% 保留、零刪除、隨時還原）；④ 自動重啟。',
       'This will: 1) persist token usage stats; 2) close Antigravity gracefully until its background service exits; 3) move finished subagents (>2h) without deleting any files (all main chats kept); 4) relaunch automatically.',
       '実行内容：① トークン統計を保存 ② Antigravity を安全終了し完全停止を確認 ③ 完了2時間超のサブエージェントのみ退避（メイン保持・削除なし） ④ 自動再起動。',
       '실행 순서: ① 토큰 사용량 장부 저장 ② Antigravity 정상 종료 및 백엔드 종료 대기 ③ 완료 후 2시간 지난 서브에이전트만 이동 (기본 대화 100% 유지, 삭제 없음) ④ 자동 재시작.',
@@ -507,7 +508,7 @@
     ],
     goMemLimitTitle: [
       '后台进程内存上限 (Go GOMEMLIMIT · 可选)',
-      '背景程序記憶體上限 (Go GOMEMLIMIT · 可選)',
+      '背景程序記憶體上限 (Go GOMEMLIMIT · 選填)',
       'Background Process Memory Limit (Go GOMEMLIMIT · Optional)',
       'バックグラウンドプロセスのメモリ上限 (Go GOMEMLIMIT・任意)',
       '백그라운드 프로세스 메모리 상한 (Go GOMEMLIMIT · 선택)',
@@ -516,8 +517,8 @@
       'Speicherlimit für Hintergrundprozesse (Go GOMEMLIMIT · Optional)',
     ],
     goMemLimitDesc: [
-      '通过 Go 1.19+ 官方用户级环境变量软限制宿主后台服务堆内存，不修改官方程序，重启 Antigravity 生效。',
-      '透過 Go 1.19+ 官方使用者級環境變數軟限制宿主背景服務堆記憶體，不修改官方程式，重啟 Antigravity 生效。',
+      '通过 Go 1.19+ 官方用户级环境变量软限制 Antigravity 后台服务堆内存，不修改官方程序，重启 Antigravity 生效。',
+      '透過 Go 1.19+ 官方使用者級環境變數軟限制 Antigravity 背景服務堆記憶體，不修改官方程式，重啟 Antigravity 生效。',
       'Uses Go 1.19+ native user-level GOMEMLIMIT env var to softly cap the host background service heap without modifying official binaries. Takes effect after restarting Antigravity.',
       'Go 1.19+ 公式のユーザー環境変数 GOMEMLIMIT でホストのバックグラウンドサービスのヒープを穏やかに制限します。公式バイナリは無改変で、再起動後に反映されます。',
       'Go 1.19+ 공식 사용자 환경 변수 GOMEMLIMIT로 호스트 백그라운드 서비스의 힙 메모리를 안전하게 제한합니다. 공식 바이너리를 수정하지 않으며 Antigravity 재시작 후 적용됩니다.',
@@ -627,7 +628,7 @@
     ],
     uninstallBtn: [
       '卸载 Prism',
-      '卸載 Prism',
+      '解除安裝 Prism',
       'Uninstall Prism',
       'Prism 削除',
       'Prism 제거',
@@ -656,10 +657,10 @@
       'Behält Chats, conversations_archive, Spark & Wissen',
     ],
     uninstallCancelBtn: ['取消', '取消', 'Cancel', '中止', '취소', 'Cancelar', 'Annuler', 'Abbrechen'],
-    uninstallConfirmBtn: ['确认卸载', '確認卸載', 'Confirm', '実行', '확인', 'Confirmar', 'Confirmer', 'Bestätigen'],
+    uninstallConfirmBtn: ['确认卸载', '確認解除安裝', 'Confirm', '実行', '확인', 'Confirmar', 'Confirmer', 'Bestätigen'],
     uninstallDone: [
       '已发起卸载，即将恢复原生界面',
-      '已發起卸載，即將還原原生介面',
+      '已發起解除安裝，即將還原原生介面',
       'Uninstalling; restoring UI',
       '削除開始・元UIへ戻ります',
       '제거 시작 중 · 기본 UI로 복원됩니다',
@@ -812,7 +813,7 @@
     ],
     setHostI18nTitle: [
       '界面汉化（内置简体中文）',
-      '介面漢化（內建簡體中文）',
+      '介面中文化',
       'Host UI Localization (zh-CN)',
       'ホストUI簡体字化 (zh-CN)',
       '호스트 UI 중국어 간체화 (zh-CN)',
@@ -821,8 +822,8 @@
       'Host-UI-Lokalisierung (zh-CN)',
     ],
     setHostI18nDesc: [
-      '自动：简中时启用 Prism 汉化并礼让外部插件；开启：强制启用内置简中；关闭：还原宿主原生英文并温和压制外部界面汉化覆盖（不修改宿主安装包）。',
-      '自動：簡中時啟用 Prism 漢化並禮讓外部外掛；開啟：強制啟用內建簡中；關閉：還原宿主原生英文並溫和壓制外部介面漢化覆蓋（不修改宿主安裝包）。',
+      '自动：简中时启用 Prism 汉化并礼让外部插件；开启：强制启用内置简中；关闭：还原 Antigravity 原生英文并温和压制外部界面汉化覆盖（不修改 Antigravity 安装包）。',
+      '自動：中文系統時啟用 Prism 中文化並禮讓外部外掛；開啟：強制啟用內建中文；關閉：還原 Antigravity 原生英文並溫和壓制外部介面中文化覆蓋（不修改 Antigravity 安裝包）。',
       'Auto: zh-CN only & yields to external plugins; On: force built-in zh-CN; Off: restore native English UI & gently suppress external UI localization overlays without modifying the host package.',
       '自動：簡体字UI時のみ有効化し外部翻訳へ譲歩；オン：内蔵簡体字を強制；オフ：標準英語UIへ復元し外部UI翻訳オーバーレイを穏やかに抑制（ホスト本体は無改変）。',
       '자동: 간체 UI일 때만 활성화하고 외부 플러그인에 양보; 켜기: 내장 간체 강제; 끄기: 호스트 기본 영어 UI 복원 및 외부 UI 번역 오버레이 완화 억제(호스트 설치 패키지 무변경).',
@@ -830,12 +831,12 @@
       'Auto : actif en zh-CN et cède aux extensions ; Activé : force le zh-CN intégré ; Désactivé : restaure l’anglais natif et atténue les traductions d’interface externes sans modifier le paquet hôte.',
       'Auto: bei zh-CN aktiv & weicht externen Plugins; Ein: erzwingt integriertes zh-CN; Aus: stellt natives Englisch wieder her & dämpft externe UI-Übersetzungen sanft, ohne das Host-Paket zu verändern.',
     ],
-    optHostI18nAuto: ['智能礼让', '智慧禮讓', 'Auto', '自動譲歩', '자동 양보', 'Auto', 'Auto', 'Auto'],
-    optHostI18nOn: ['启用汉化', '啟用漢化', 'On (zh-CN)', 'オン (簡体字)', '켜기 (간체)', 'Sí (zh-CN)', 'Activé (zh-CN)', 'Ein (zh-CN)'],
+    optHostI18nAuto: ['智能礼让', '自動', 'Auto', '自動譲歩', '자동 양보', 'Auto', 'Auto', 'Auto'],
+    optHostI18nOn: ['启用汉化', '啟用中文化', 'On (zh-CN)', 'オン (簡体字)', '켜기 (간체)', 'Sí (zh-CN)', 'Activé (zh-CN)', 'Ein (zh-CN)'],
     optHostI18nOff: ['原生英文', '原生英文', 'Native EN', '標準英語', '원본 영어', 'Inglés nativo', 'Anglais natif', 'Natives EN'],
     hostLocStatusEnforced: [
-      '已强制还原宿主原生英文',
-      '已強制還原宿主原生英文',
+      '已强制还原 Antigravity 原生英文',
+      '已強制還原 Antigravity 原生英文',
       'Enforcing native English UI',
       'ホスト標準英語を強制復元中',
       '호스트 기본 영어 강제 복원 중',
@@ -845,7 +846,7 @@
     ],
     hostLocStatusBlocked: [
       '检测到外部汉化脚本持续强行覆写，已触发防循环保护；建议在扩展管理器中停用外部汉化插件。',
-      '偵測到外部漢化腳本持續強行覆寫，已觸發防迴圈保護；建議在擴充功能管理員中停用外部漢化外掛。',
+      '偵測到外部中文化腳本持續強行覆寫，已觸發防迴圈保護；建議在擴充功能管理員中停用外部中文化外掛。',
       'External localization script keeps overriding the UI; loop-guard protection is active. Consider disabling the external localization extension in Extensions.',
       '外部翻訳スクリプトによる継続的な上書きを検出したため、ループ防止保護が作動しました。拡張機能マネージャーから該当の翻訳拡張を無効化することをおすすめします。',
       '외부 번역 스크립트가 UI를 계속 덮어쓰고 있어 무한 루프 방지 보호가 작동했습니다. 확장 관리자에서 외부 번역 확장을 비활성화하는 것을 권장합니다.',
@@ -855,7 +856,7 @@
     ],
     hostI18nYieldHint: [
       '已检测外部汉化并自动礼让',
-      '已偵測外部漢化並自動禮讓',
+      '已偵測外部中文化並自動禮讓',
       'Detected external localization — auto-yielded',
       '外部翻訳を検出し自動譲歩中',
       '외부 번역 감지됨 — 자동 양보 중',
@@ -865,7 +866,7 @@
     ],
     hostI18nOffExtHint: [
       '已关闭 Prism 内置汉化；检测到外部汉化插件或客户端汉化补丁仍在接管界面。',
-      '已關閉 Prism 內建漢化；偵測到外部漢化外掛或用戶端補丁仍在接管介面。',
+      '已關閉 Prism 內建中文化；偵測到外部中文化外掛或用戶端補丁仍在接管介面。',
       'Prism host localization is off; an external localization plugin or client patch is still active.',
       'Prism のホスト翻訳はオフです（外部翻訳プラグインまたはクライアントパッチが有効です）。',
       'Prism 호스트 번역이 꺼져 있습니다(외부 번역 플러그인 또는 클라이언트 패치가 활성 상태입니다).',
@@ -937,8 +938,8 @@
       'Alabaster Warm wendet automatisch die warme Oberfläche an',
     ],
     lightPresetHintHost: [
-      '当前跟随宿主主题，切换为 Obsidian 配色并在浅色下生效',
-      '目前跟隨宿主主題，切換為 Obsidian 配色並在淺色下生效',
+      '当前跟随 Antigravity 主题，切换为 Obsidian 配色并在浅色下生效',
+      '目前跟隨 Antigravity 主題，切換為 Obsidian 配色並在淺色下生效',
       'Following host theme — select Obsidian palette in Light mode to customize',
       'ホスト連動中です（ライトモード＋Obsidian 選択時に有効）',
       '호스트 테마 따름 — 라이트 모드에서 Obsidian 팔레트 선택 시 적용',
@@ -989,7 +990,7 @@
     ],
     setEffortMemoryTitle: [
       '跨模型记住推理档位',
-      '跨模型記住推理檔位',
+      '跨模型記住推理等級',
       'Remember Effort Per Model',
       'モデル別推論レベル記憶',
       '모델별 추론 강도 기억',
@@ -999,7 +1000,7 @@
     ],
     setEffortMemoryDesc: [
       '切换模型或关闭滑块后，仍自动记住每个模型与 Orchestrator 上次选过的推理档位，不再回落默认 Medium。',
-      '切換模型或關閉滑桿後，仍自動記住每個模型與 Orchestrator 上次選過的推理檔位，不再回落預設 Medium。',
+      '切換模型或關閉滑桿後，仍自動記住每個模型與 Orchestrator 上次選過的推理等級，不再回落預設 Medium。',
       'Remember your last reasoning effort per model and Orchestrator planner, even with the slider turned off.',
       'スライダーオフ時も含め、モデル別および Orchestrator の前回の推論レベルを自動記憶します。',
       '슬라이더가 꺼져 있어도 모델 및 Orchestrator별 마지막 추론 강도를 기억합니다.',
@@ -1116,8 +1117,8 @@
     ],
     setSidebarCompactTitle: ['紧凑侧栏间距', '緊湊側邊欄間距', 'Compact Sidebar', 'コンパクトサイドバー', '컴팩트 사이드바', 'Barra lateral compacta', 'Barre latérale compacte', 'Kompakte Seitenleiste'],
     setSidebarCompactDesc: [
-      '进一步收紧侧栏对话行高，一屏展示更多历史会话。',
-      '進一步收緊側邊欄對話行高，一屏顯示更多歷史對話。',
+      '进一步收紧侧栏对话行高，一個畫面展示更多历史会话。',
+      '進一步收緊側邊欄對話行高，一個畫面顯示更多歷史對話。',
       'Tighten sidebar row height from 28px to 24px.',
       'サイドバーの行高をさらに詰めて表示件数を増やします。',
       '사이드바 줄 높이를 28px에서 24px로 더 조밀하게 줄입니다.',
@@ -1138,8 +1139,8 @@
     ],
     setPlaceholderTitle: ['输入框提示语风格', '輸入框提示語風格', 'Placeholder Style', 'プレースホルダー', '플레이스홀더 스타일', 'Estilo de marcador', 'Style d’invite', 'Platzhalter-Stil'],
     setPlaceholderDesc: [
-      '在极简 Studio 文案与宿主原生提示语之间切换。',
-      '在極簡 Studio 文案與宿主原生提示語之間切換。',
+      '在极简 Studio 文案与 Antigravity 原生提示语之间切换。',
+      '在極簡 Studio 文案與 Antigravity 原生提示語之間切換。',
       'Switch between Studio placeholder copy and host default.',
       'Studio スタイルのヒント文と標準を切り替えます。',
       '간결한 Studio 문구와 호스트 기본 안내 문구 사이를 전환합니다.',
@@ -1161,7 +1162,7 @@
     ],
     rowContextMenuTitle: [
       '会话直触右键菜单 (/btw)',
-      '會話直觸右鍵選單 (/btw)',
+      '對話右鍵快捷選單 (/btw)',
       'Conversation Quick Menu (/btw)',
       '会話クイック右クリック (/btw)',
       '대화 빠른 우클릭 메뉴 (/btw)',
@@ -1171,7 +1172,7 @@
     ],
     rowContextMenuDesc: [
       '在会话任意位置右键直接拉起 /btw 侧边会话并预填选区，及一键直触 /compact 等指令；按住 Shift+右键保留系统菜单。',
-      '在對話任意位置右鍵直接拉起 /btw 側邊對話並預填選區，及一鍵直觸 /compact 等指令；按住 Shift+右鍵保留系統選單。',
+      '在對話任意位置右鍵直接拉起 /btw 側邊對話並預填選區，及一鍵觸發 /compact 等指令；按住 Shift+右鍵保留系統選單。',
       'Right-click anywhere in a conversation to launch /btw side chat with selected text or run /compact; hold Shift+Right-Click for the native menu.',
       '会話内の任意箇所を右クリックして選択テキスト付きで /btw サイド会話や /compact を即起動（Shift+右クリックで標準メニュー）。',
       '대화 어디서나 우클릭하여 선택 텍스트로 /btw 사이드 채팅이나 /compact를 바로 실행합니다(Shift+우클릭으로 기본 메뉴).',
@@ -1179,10 +1180,10 @@
       'Clic droit dans une conversation pour ouvrir /btw avec la sélection ou lancer /compact (Maj+Clic droit pour le menu natif).',
       'Rechtsklick in einer Unterhaltung startet /btw-Seitenchat mit Auswahl oder /compact (Shift+Rechtsklick für natives Menü).',
     ],
-    setMotionLevelTitle: ['动效档位', '動效檔位', 'Motion Level', 'モーション強度', '모션 강도', 'Nivel de animación', 'Niveau d’animation', 'Animationsstufe'],
+    setMotionLevelTitle: ['动效档位', '動畫等級', 'Motion Level', 'モーション強度', '모션 강도', 'Nivel de animación', 'Niveau d’animation', 'Animationsstufe'],
     setMotionLevelDesc: [
-      '控制交互动画、流式吐字与场景切换的动效丰富度。',
-      '控制互動動畫、流式吐字與場景切換的動效豐富度。',
+      '控制交互动画、逐字輸出与场景切换的动效丰富度。',
+      '控制互動動畫、逐字輸出與場景切換的動畫豐富度。',
       'Control spring micro-interactions, streaming text reveal, and scene transitions.',
       'スプリング操作、ストリーミング表示、画面切替の演出強度を調整します。',
       '스프링 미세 상호작용, 스트리밍 텍스트 및 장면 전환 효과를 조절합니다.',
@@ -1194,10 +1195,10 @@
     optMotionSubtle: ['克制', '克制', 'Subtle', '控えめ', '절제', 'Sutil', 'Subtil', 'Dezent'],
     optMotionStandard: ['标准', '標準', 'Standard', '標準', '표준', 'Estándar', 'Standard', 'Standard'],
     optMotionUltra: ['完整', '完整', 'Ultra', 'フル', '최대', 'Ultra', 'Ultra', 'Ultra'],
-    setTargetFpsTitle: ['目标刷新帧率', '目標重新整理幀率', 'Target Frame Rate', '目標フレームレート', '목표 프레임 레이트', 'Frecuencia de cuadros', 'Fréquence cible (FPS)', 'Ziel-Bildrate'],
+    setTargetFpsTitle: ['目标刷新帧率', '畫面更新率上限', 'Target Frame Rate', '目標フレームレート', '목표 프레임 레이트', 'Frecuencia de cuadros', 'Fréquence cible (FPS)', 'Ziel-Bildrate'],
     setTargetFpsDesc: [
       '控制边框流光、首页波纹与水晶条/药水瓶等交互动画的活跃帧率上限（静止自动休眠）。',
-      '控制邊框流光、首頁波紋與水晶條/藥水瓶等互動動畫的活躍幀率上限（靜止自動休眠）。',
+      '控制邊框流光、首頁波紋與水晶條/藥水瓶等互動動畫的活躍畫面更新率上限（靜止自動休眠）。',
       'Cap active FPS for prism rim, home ripples, crystal bar & vial animations (auto-sleeps when idle).',
       '枠光・ホーム波紋・クリスタル/バイアル等の動作FPS上限（静止時は自動スリープ）。',
       '프리즘 테두리, 홈 리플, 크리스탈 바 및 바이알 애니메이션의 활성 FPS 상한을 설정합니다(유휴 시 자동 절전).',
@@ -1300,8 +1301,8 @@
       'Gedanken-Übersetzungsmodus',
     ],
     setThoughtModeDesc: [
-      '支持免配置机器翻译，或接入 OpenAI 兼容接口流式翻译润色。',
-      '支援免設定機器翻譯，或接入 OpenAI 相容介面流式翻譯潤色。',
+      '支持免配置机器翻译，或接入 OpenAI 兼容接口串流翻译润色。',
+      '支援免設定機器翻譯，或接入 OpenAI 相容介面串流翻譯潤色。',
       'Translate English reasoning chains via zero-config Machine Translate or streaming OpenAI-compatible AI polish.',
       'キー不要の機械翻訳、または OpenAI 互換 API によるストリーミング翻訳・推敲を選択します。',
       '설정 없는 기계 번역 또는 OpenAI 호환 API 스트리밍 AI 번역을 선택합니다.',
@@ -1324,7 +1325,7 @@
     ],
     setThoughtTriggerDesc: [
       '「完结预译」在最新思考块输出结束后后台静默预热缓存；「点开按需」仅在展开思考折叠块时请求。',
-      '「完結預譯」在最新思考區塊輸出結束後背景靜默預熱快取；「點開按需」僅在展開思考摺疊區塊時請求。',
+      '「完成後先翻譯」在最新思考區塊輸出結束後背景靜默預熱快取；「展開時才翻譯」僅在展開思考摺疊區塊時請求。',
       'Preload latest finished thought in background, or translate strictly on expand to save tokens.',
       '完了時にバックグラウンドで事前翻訳するか、展開時のみオンデマンド翻訳するかを選択します。',
       '완료 시 백그라운드에서 미리 번역하거나, 펼칠 때만 요청해 토큰을 절약합니다.',
@@ -1332,8 +1333,8 @@
       'Précharge la dernière réflexion en arrière-plan ou traduit uniquement au dépliage.',
       'Lädt abgeschlossene Gedanken im Hintergrund vor oder übersetzt erst beim Aufklappen.',
     ],
-    optTriggerPreload: ['完结预译', '完結預譯', 'Preload', '完了時プリロード', '완료 시 미리 번역', 'Precargar', 'Précharger', 'Vorladen'],
-    optTriggerExpand: ['点开按需', '點開按需', 'On Expand', '展開時のみ', '펼칠 때만', 'Al expandir', 'Au dépliage', 'Beim Aufklappen'],
+    optTriggerPreload: ['完结预译', '完成後先翻譯', 'Preload', '完了時プリロード', '완료 시 미리 번역', 'Precargar', 'Précharger', 'Vorladen'],
+    optTriggerExpand: ['点开按需', '展開時才翻譯', 'On Expand', '展開時のみ', '펼칠 때만', 'Al expandir', 'Au dépliage', 'Beim Aufklappen'],
     thoughtStyleLabel: ['润色文风预设', '潤色文風預設', 'Polishing Style', '推敲スタイル', '다듬기 스타일', 'Estilo de pulido', 'Style de rédaction', 'Schreibstil'],
     optStyleTech: ['专业工程手稿', '專業工程手稿', 'Technical Manuscript', '技術エンジニアリング', '기술 엔지니어링 노트', 'Manuscrito técnico', 'Manuscrit technique', 'Technisches Manuskript'],
     optStyleConcise: ['精炼核心要点', '精煉核心要點', 'Concise Key Points', '要点サマリー', '핵심 요점 요약', 'Puntos clave concisos', 'Points clés concis', 'Prägnante Kernpunkte'],
@@ -1442,19 +1443,19 @@
     optCornerBalanced: ['均衡标准', '均衡標準', 'Balanced', '標準', '균형', 'Equilibrado', 'Équilibré', 'Ausgewogen'],
     optCornerSoft: ['柔和圆润', '柔和圓潤', 'Soft', 'ソフト', '소프트', 'Suave', 'Doux', 'Weich'],
 
-    setScrollBottomTitle: ['回到底部滚落动效', '回到底部滾落動效', 'Scroll-to-Bottom Motion', '最下部スクロール演出', '맨 아래로 스크롤 모션', 'Desplazamiento al fondo', 'Défilement vers le bas', 'Nach-unten-Scrollen'],
+    setScrollBottomTitle: ['回到底部滚落动效', '回到底部滾落動畫', 'Scroll-to-Bottom Motion', '最下部スクロール演出', '맨 아래로 스크롤 모션', 'Desplazamiento al fondo', 'Défilement vers le bas', 'Nach-unten-Scrollen'],
     setScrollBottomDesc: [
-      '点击「回到底部」按钮时采用高速惯性滑落并贴底柔刹（手拨滚轮即刻中断），或切回原生瞬移。',
-      '點擊「回到底部」按鈕時採用高速慣性滑落並貼底柔煞（手撥滾輪即刻中斷），或切回原生瞬移。',
+      '点击「回到底部」按钮时采用高速惯性滑落并贴底柔刹（手拨滚轮即刻中断），或切回直接跳轉。',
+      '點擊「回到底部」按鈕時採用慣性捲動滑落並貼底柔煞（手撥滾輪即刻中斷），或切回直接跳轉。',
       'Use high-speed inertial glide when clicking Scroll-to-Bottom (wheel interrupts instantly), or keep native instant jump.',
-      '「最下部へ戻る」クリック時に高速慣性スクロール（ホイール操作で即時中断）を使うか、標準の瞬間移動にするか選びます。',
+      '「最下部へ戻る」クリック時に慣性捲動スクロール（ホイール操作で即時中断）を使うか、標準の瞬間移動にするか選びます。',
       '맨 아래로 이동 클릭 시 고속 관성 스크롤(휠 조작 시 즉시 중단)을 쓰거나 기본 즉시 이동을 유지합니다.',
       'Usa deslizamiento inercial rápido al pulsar Ir abajo (la rueda interrumpe al instante) o salto instantáneo.',
       'Utilise un glissement inertiel rapide vers le bas (interrompu par la molette) ou le saut instantané.',
       'Nutzt schnelles Trägheitsgleiten beim Klick auf Nach unten (Mausrad stoppt sofort) oder Direktsprung.',
     ],
-    optScrollBottomSmooth: ['高速惯性', '高速慣性', 'Fast Glide', '高速慣性', '고속 관성', 'Deslizamiento', 'Glisse rapide', 'Schnellgleiten'],
-    optScrollBottomInstant: ['原生瞬移', '原生瞬移', 'Instant', '瞬間移動', '즉시 이동', 'Instantáneo', 'Instantané', 'Sofort'],
+    optScrollBottomSmooth: ['高速惯性', '慣性捲動', 'Fast Glide', '慣性捲動', '고속 관성', 'Deslizamiento', 'Glisse rapide', 'Schnellgleiten'],
+    optScrollBottomInstant: ['直接跳轉', '直接跳轉', 'Instant', '瞬間移動', '즉시 이동', 'Instantáneo', 'Instantané', 'Sofort'],
     inlineDiffOpenSidebar: ['在侧栏打开', '在側欄開啟', 'Open in Sidebar', 'サイドバーで開く', '사이드바에서 열기', 'Abrir en barra lateral', 'Ouvrir dans la barre', 'In Seitenleiste öffnen'],
     inlineDiffCollapse: ['收起', '收合', 'Collapse', '閉じる', '접기', 'Contraer', 'Réduire', 'Einklappen'],
     inlineDiffLoading: ['正在读取差异...', '正在讀取差異...', 'Loading diff...', '差分を読み込み中...', '차이 불러오는 중...', 'Cargando diferencias...', 'Chargement du diff...', 'Diff wird geladen...'],
@@ -1600,7 +1601,7 @@
     setThoughtViewTitle: ['译文排版视图', '譯文排版檢視', 'Translated Thought View', '翻訳表示レイアウト', '번역 보기 레이아웃', 'Vista de traducción', 'Vue de traduction', 'Übersetzungsansicht'],
     setThoughtViewDesc: [
       '在「沉浸纯译文」与「中英段落上下双语对照」之间切换。',
-      '在「沉浸純譯文」與「原文譯文上下雙語對照」之間切換。',
+      '在「只顯示譯文」與「原文譯文上下雙語對照」之間切換。',
       'Switch between clean immersive translation and stacked bilingual view.',
       '没入型の翻訳のみ表示と、原文・訳文の二言語対訳表示を切り替えます。',
       '깔끔한 번역 전용 보기와 원문/번역 상하 이중언어 대조 보기 사이를 전환합니다.',
@@ -1608,7 +1609,7 @@
       'Bascule entre traduction immersive et vue bilingue superposée.',
       'Wechselt zwischen immersiver Übersetzung und gestapelter zweisprachiger Ansicht.',
     ],
-    optThoughtImmersive: ['沉浸纯译文', '沉浸純譯文', 'Immersive', '翻訳のみ', '번역 전용', 'Inmersiva', 'Immersive', 'Immersiv'],
+    optThoughtImmersive: ['沉浸纯译文', '只顯示譯文', 'Immersive', '翻訳のみ', '번역 전용', 'Inmersiva', 'Immersive', 'Immersiv'],
     optThoughtBilingual: ['双语上下对照', '雙語上下對照', 'Bilingual', '二言語対訳', '이중언어 대조', 'Bilingüe', 'Bilingue', 'Zweisprachig'],
 
     cfgToolbarTitle: ['配置备份与重置', '設定備份與重設', 'Configuration Backup & Reset', '設定のバックアップと初期化', '설정 백업 및 초기화', 'Respaldo y reinicio', 'Sauvegarde et réinitialisation', 'Konfigurations-Backup & Reset'],
@@ -1799,7 +1800,7 @@
     return { lang: norm, strings };
   }
 
-  // 全局宿主 DOM 词典覆盖默认置空（不干涉宿主原生语言与界面文案）
+  // 全局 Antigravity DOM 词典覆盖默认置空（不干涉 Antigravity 原生语言与界面文案）
   const DICT_ROWS = [];
 
   function resolveLocaleBundle(lang) {

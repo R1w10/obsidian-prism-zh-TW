@@ -1,3 +1,4 @@
+/* MODIFIED 2026-12-10: unofficial Traditional Chinese (Taiwan) build; see MODIFICATIONS.txt. Original: Obsidian Prism by RMvdesi, GPL-3.0-only. */
 /**
  * Obsidian Prism — Issue #18 Layer B: On-Demand Swarm Board Sidecar Localization Runtime
  * Zero-dependency UMD runtime (CommonJS + Browser IIFE) dedicated strictly to
@@ -42,7 +43,7 @@
  var SAFE_ATTR_ONLY_CLASSES = { 'msg-channel': 1, mention: 1, 'o2-sttag': 1, 'hv-row': 1 };
  var BUILTIN_THREAD_TITLES = { Other: 1, Tasks: 1, 'Needs you': 1, Stuck: 1, 'Waiting on @coordinator': 1 };
   var RE_RMETA_EN = /^(\d+) of (\d+) tasks done$/;
-  var RE_RMETA_ZH = /^(\d+) \/ (\d+) 项任务已完成$/;
+  var RE_RMETA_ZH = /^(\d+) \/ (\d+) [项項]任[务務]已完成$/;
   function hasClass(el, cls) {
     if (!el || el.nodeType !== 1) return false;
     if (el.classList && typeof el.classList.contains === 'function') {

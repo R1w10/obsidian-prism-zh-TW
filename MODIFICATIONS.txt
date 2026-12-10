@@ -1,0 +1,29 @@
+﻿MODIFICATIONS / 修改說明
+Unofficial modified build of Obsidian Prism (https://github.com/RMvdesi/obsidian-prism) by RMvdesi.
+License: GPL-3.0-only. Not endorsed by RMvdesi or Google.
+
+Based on commit: 0b1982b243fdd03d4b56344496b28eca77f052af (v1.0.9-beta.6)
+Modified: 2026-12-06 to 2026-12-10
+
+Changes 修改內容:
+- 將 Antigravity 介面翻譯轉為繁體中文（台灣），調整用語並補上漏翻
+- 讓 zh-TW / zh-HK / zh-Hant 系統語言也啟用介面中文化
+- 調整 Obsidian Prism 設定面板的繁體中文用語
+- 新增安裝.bat、解除安裝.bat、請先看我.txt、zh-TW 資料夾
+- 未收錄上游的 test 與 .github 資料夾
+
+Modified files 修改過的檔案:
+- i18n-locales.js
+- settings-panel.js
+- src/channels/builders-i18n.cjs
+- src/compiler/ch1-templates.cjs
+- src/runtime/i18n-ext-beta4.js
+- ui-runtime.js
+- vendor/custom-assets/custom-assets-i18n.js
+- vendor/host-i18n/host-i18n-runtime.js
+- vendor/host-i18n/swarm-i18n-runtime.js
+- vendor/host-i18n/swarm-zh-CN.json
+- vendor/host-i18n/zh-CN.json
+
+zh-TW/apply-zh-tw.cjs 是產生上述修改的腳本，供參考；需要上游的 git 儲存庫與 opencc-js。
+- README.md 改為本修改版的說明，上游原本的內容移到 README.upstream.md

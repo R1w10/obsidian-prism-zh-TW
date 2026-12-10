@@ -1,3 +1,4 @@
+/* MODIFIED 2026-12-10: unofficial Traditional Chinese (Taiwan) build; see MODIFICATIONS.txt. Original: Obsidian Prism by RMvdesi, GPL-3.0-only. */
 // Beta.4 独立 9 语种扩展词典（Issue #98 自定义字体 + Issue #101 忽略系统减弱动效 + 性能模式）
 // 严格遵循 9 语种规范：zh-CN / zh-TW / en / ja / ko / es / fr / de / tr；非 CJK 语种 0 汉字、0 yue、0 禁用词
 (function (root, factory) {
@@ -30,7 +31,7 @@
     ],
     setPerformanceModeDesc: [
       '无损调节运行期帧率上限、渲染分辨率与瞬态模糊，不改写您的动效、波纹或宠物设置，随时切回原样恢复。',
-      '無損調節執行期影格率上限、渲染解析度與瞬態模糊，不改寫您的動效、波紋或寵物設定，隨時切回原樣恢復。',
+      '無損調節執行期畫面更新率上限、渲染解析度與瞬態模糊，不改寫您的動畫、波紋或寵物設定，隨時切回原樣恢復。',
       'Losslessly caps runtime FPS, render DPR, and heavy blur without altering your motion, ripple, or mascot settings; switch back anytime to restore.',
       'モーション・波紋・マスコット設定を変更せず、実行時の FPS 上限・DPR・高負荷ブラーを非破壊で調整します。いつでも元に戻せます。',
       '모션, 물결, 마스코트 설정을 덮어쓰지 않고 실행 시 FPS 상한, DPR 및 무거운 블러를 무손실로 조절합니다. 언제든 원래대로 복원됩니다.',
@@ -41,7 +42,7 @@
     ],
     optPerfPerformance: [
       '极速省电',
-      '極速省電',
+      '省電',
       'Performance',
       'パフォーマンス',
       '성능 우선',
@@ -74,7 +75,7 @@
     ],
     setIgnoreReducedMotionTitle: [
       '忽略系统减弱动效',
-      '忽略系統減弱動效',
+      '忽略系統減弱動畫',
       'Ignore System Reduced Motion',
       'システムの視差効果を減らす設定を無視',
       '시스템 동작 줄이기 무시',
@@ -85,7 +86,7 @@
     ],
     setIgnoreReducedMotionDesc: [
       '关闭 Windows/macOS 系统动画时，仍允许 Prism 按所选动效档位播放；「动效关闭」仍完全禁用全部动效。',
-      '關閉 Windows/macOS 系統動畫時，仍允許 Prism 依所選動效檔位播放；「動效關閉」仍會完全停用所有動效。',
+      '關閉 Windows/macOS 系統動畫時，仍允許 Prism 依所選動畫等級播放；「動畫關閉」仍會完全停用所有動畫。',
       'Allow Prism animations to play at the selected Motion Level even when OS animations are disabled. Motion Level "Off" always disables all animations.',
       'Windows/macOS のシステムアニメーションが無効でも、選択したモーション強度で Prism アニメーションを再生します。「オフ」時は常に完全無効です。',
       'Windows/macOS 시스템 애니메이션이 꺼져 있어도 선택한 모션 강도로 Prism 애니메이션을 재생합니다. 모션 강도 "끄기"는 항상 모든 애니메이션을 비활성화합니다.',
@@ -117,8 +118,8 @@
       'Eş aralıklı kod bloklarını veya arayüz simgelerini etkilemeden sohbet metni ve giriş kutusu yazı tipini özelleştirir. Eksik glifler otomatik olarak sistem yazı tipine döner.',
     ],
     optChatFontDefault: [
-      '宿主默认',
-      '宿主預設',
+      'Antigravity 默认',
+      'Antigravity 預設',
       'Host Default',
       'ホスト既定',
       '호스트 기본값',
@@ -249,8 +250,8 @@
       'Otomatik tamamlama için {n} yerel yazı tipi yüklendi',
     ],
     fontLocalUnsupported: [
-      '当前宿主不支持读取本机字体，请直接手动输入字体名称',
-      '目前宿主不支援讀取本機字型，請直接手動輸入字型名稱',
+      '当前 Antigravity 不支持读取本机字体，请直接手动输入字体名称',
+      '目前 Antigravity 不支援讀取本機字型，請直接手動輸入字型名稱',
       'Local font enumeration is unavailable here; type font names manually',
       'この環境ではローカルフォント一覧を取得できません。手動で入力してください',
       '이 환경에서는 로컬 글꼴 조회를 지원하지 않습니다. 직접 입력해 주세요',
@@ -293,8 +294,8 @@
       'Alt Çubuk Kota Görünümü',
     ],
     setTelemetryQuotaModeDesc: [
-      '控制输入框底部栏配额槽位：紧凑单槽仅显示更吃紧的窗口（5h 或周），悬停或点击即可查看全部详情；双槽模式在宽度充裕时同时显示 5h 与周。',
-      '控制輸入框底部欄配額槽位：精簡單槽僅顯示較吃緊的視窗（5h 或週），懸停或點擊即可檢視完整詳情；雙槽模式在寬度充裕時同時顯示 5h 與週。',
+      '控制输入框底部栏配额欄位：紧凑单槽仅显示更吃紧的窗口（5h 或周），悬停或点击即可查看全部详情；双槽模式在宽度充裕时同时显示 5h 与周。',
+      '控制輸入框底部欄配額欄位：單欄精簡僅顯示較吃緊的視窗（5h 或週），懸停或點擊即可檢視完整詳情；雙欄模式在寬度充裕時同時顯示 5h 與週。',
       'Controls quota slots in the composer footer: Compact shows only the tighter window (5h or Weekly) with full details on hover/click; Both shows 5h and Weekly side by side when space allows.',
       '入力欄フッターの枠表示を制御します。コンパクトは残量が少ない窓（5h または週）のみを表示し、ホバー／クリックで全詳細を確認できます。両方表示は幅に余裕がある時に 5h と週を同時表示します。',
       '입력창 하단 할당량 슬롯을 제어합니다. 간략 모드는 더 빠듯한 창(5h 또는 주간)만 표시하며 호버/클릭 시 전체 세부 정보를 봅니다. 모두 표시는 너비가 충분할 때 5h와 주간을 함께 표시합니다.',
@@ -305,7 +306,7 @@
     ],
     optQuotaCompact: [
       '紧凑单槽',
-      '精簡單槽',
+      '單欄精簡',
       'Compact',
       'コンパクト',
       '간략',
@@ -316,7 +317,7 @@
     ],
     optQuotaBoth: [
       '5h + 周双槽',
-      '5h + 週雙槽',
+      '5h + 週雙欄',
       'Both (5h + Wk)',
       '両方 (5h + 週)',
       '모두 (5h + 주)',
@@ -349,7 +350,7 @@
     ],
     setProjectPartitionsLabel: [
       '项目分区',
-      '專案分區',
+      '專案分類',
       'Project Partitions',
       'プロジェクトセクション',
       '프로젝트 섹션',
@@ -360,7 +361,7 @@
     ],
     setProjectPartitionsDesc: [
       '在项目菜单中支持归类到自定义分区，并在侧边栏与 Projects 同级展开三级目录。',
-      '在專案選單中支援歸類到自訂分區，並在側邊欄與 Projects 同級展開三級目錄。',
+      '在專案選單中支援歸類到自訂分類，並在側邊欄與 Projects 同級展開三級目錄。',
       'Group projects into custom sidebar partitions alongside Projects with 3-level drill-down.',
       'プロジェクトをカスタムセクションへ分類し、Projects と同階層で 3 階層表示します。',
       '프로젝트를 사용자 지정 섹션으로 분류하여 Projects와 같은 계층의 3단계 트리로 표시합니다.',
@@ -371,7 +372,7 @@
     ],
     setPeriodicPickerDesc: [
       '长按底部模型选择器开启标准元素周期表（默认），可选高占用 3D 机械键盘；短按仍开原生列表。',
-      '長按底部模型選擇器開啟標準元素週期表（預設），可選高佔用 3D 機械鍵盤；短按仍開原生清單。',
+      '長按底部模型選擇器開啟標準元素週期表（預設），可選較耗效能 3D 機械鍵盤；短按仍開原生清單。',
       'Long-press the bottom model selector for the standard periodic table (default), or optional high-load 3D mechanical keyboard; short-click opens the native list.',
       '下部のモデル選択を長押しで標準の元素周期表（既定）を開きます。高負荷の 3D メカニカルキーボードも選択可（短押しは標準一覧）。',
       '하단 모델 선택기를 길게 눌러 표준 주기율표(기본값)를 엽니다. 고부하 3D 기계식 키보드도 선택할 수 있으며, 짧게 클릭하면 기본 목록이 열립니다.',
@@ -404,7 +405,7 @@
     ],
     optPeriodic3d: [
       '3D 键盘（高占用）',
-      '3D 鍵盤（高佔用）',
+      '3D 鍵盤（較耗效能）',
       '3D Keyboard (High Load)',
       '3D キーボード（高負荷）',
       '3D 키보드 (고부하)',

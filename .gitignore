@@ -39,3 +39,6 @@ tools/wgc-scene-bridge/obj/
 docs/audit/
 *.bak
 *.swp
+
+# zh-TW installer log
+安裝紀錄.txt
